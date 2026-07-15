@@ -1,0 +1,19 @@
+.empty-list {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    text-align: center;
+}
+
+.empty-list h1 {
+    font-size: 2.5rem;
+}
+
+.empty-list p {
+    font-size: 1.1rem;
+    color: #b3b3b3;
+}
