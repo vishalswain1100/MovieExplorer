@@ -1,7 +1,7 @@
 import avengersPoster from "../assets/images/avengers.jpg";
 import interstellarPoster from "../assets/images/interstellar.jpg";
 import oppenhiemerPoster from "../assets/images/oppenhiemer.jpg";
-import BleachPoster from "../assets/images/Bleach.jpg";
+import BleachPoster from "../assets/images/bleach.jpg";
 import OpPoster from "../assets/images/one piece.jpg";
 import narutoPoster from "../assets/images/naruto.jpg";
 import gintamaPoster from "../assets/images/gintama.jpg";
